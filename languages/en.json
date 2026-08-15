@@ -14,6 +14,14 @@
         "style": "Style",
         "synth": "Synth"
       },
+      "details": {
+        "look": {
+          "label": "Look"
+        },
+        "biography": {
+          "label": "Biography"
+        }
+      },
       "attrTop": {
         "harm": {
           "label": "Harm Clock",
@@ -33,20 +41,13 @@
         }
       },
       "attrLeft": {
-        "look": {
-          "label": "Look"
-        },
         "directives": {
-          "label": "Directives",
-          "description": "Your two Personal Directives plus the current Mission Directives."
+          "label": "Mission Directives",
+          "description": "The MC's directives for the current job. Mark XP as the team first completes each. Your two Personal Directives live on the Moves tab under Directives."
         },
         "links": {
           "label": "Links",
           "description": "Your relationships with the other characters. Roll Links to help or interfere."
-        },
-        "contacts": {
-          "label": "Contacts",
-          "description": "People you can go to for help. Roll Style to hit the street."
         },
         "intel": {
           "label": "[Intel]",
@@ -91,6 +92,9 @@
         },
         "cyberware": {
           "label": "Cyberware"
+        },
+        "contact": {
+          "label": "Contacts"
         }
       }
     },

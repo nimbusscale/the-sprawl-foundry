@@ -35,6 +35,11 @@ export const configSheet = async () => {
           style: { label: i18n("sprawl.character.stats.style"), value: 0 },
           synth: { label: i18n("sprawl.character.stats.synth"), value: 0 }
         },
+        // Description tab — free-form narrative fields (rich text editors).
+        details: {
+          look: { label: i18n("sprawl.character.details.look.label"), value: "" },
+          biography: { label: i18n("sprawl.character.details.biography.label"), value: "" }
+        },
         // Top attributes — the countdown-clock and resource trackers.
         attributes: {
           harm: {
@@ -79,15 +84,6 @@ export const configSheet = async () => {
         },
         // Left attributes — narrative fields and mission holds.
         attrLeft: {
-          look: {
-            label: i18n("sprawl.character.attrLeft.look.label"),
-            description: null,
-            customLabel: false,
-            userLabel: false,
-            position: "left",
-            type: "LongText",
-            value: ""
-          },
           directives: {
             label: i18n("sprawl.character.attrLeft.directives.label"),
             description: i18n("sprawl.character.attrLeft.directives.description"),
@@ -100,15 +96,6 @@ export const configSheet = async () => {
           links: {
             label: i18n("sprawl.character.attrLeft.links.label"),
             description: i18n("sprawl.character.attrLeft.links.description"),
-            customLabel: false,
-            userLabel: false,
-            position: "left",
-            type: "LongText",
-            value: ""
-          },
-          contacts: {
-            label: i18n("sprawl.character.attrLeft.contacts.label"),
-            description: i18n("sprawl.character.attrLeft.contacts.description"),
             customLabel: false,
             userLabel: false,
             position: "left",
@@ -190,6 +177,12 @@ export const configSheet = async () => {
           },
           cyberware: {
             label: i18n("sprawl.character.equipmentTypes.cyberware.label"),
+            moves: []
+          },
+          // Contacts live here as one item per contact — easy to add, edit, and
+          // remove as the character's network grows over a campaign.
+          contact: {
+            label: i18n("sprawl.character.equipmentTypes.contact.label"),
             moves: []
           }
         }
