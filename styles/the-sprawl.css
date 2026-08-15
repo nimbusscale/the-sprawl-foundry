@@ -91,6 +91,17 @@
   background: rgba(0, 229, 255, 0.04);
 }
 
+/* ProseMirror editor toolbar (Look / Directives / Links / Contacts). Foundry
+   renders the toolbar with its light-theme palette, so the format icons come
+   out near-black and disappear on our dark sheet. Force the toolbar's text and
+   icons light. The pop-up dropdown menus keep their own light background and
+   stay readable, so they're left alone. */
+.pbta.sheet :is(.actor, .item) section.window-content
+  :is(prose-mirror, .prosemirror) menu
+  :is(button, button i, .pm-dropdown, .pm-dropdown span, .source-code) {
+  color: #c9d1d9;
+}
+
 /* Character image */
 .pbta.sheet .cell--image {
   background: rgba(255, 46, 136, 0.12);
