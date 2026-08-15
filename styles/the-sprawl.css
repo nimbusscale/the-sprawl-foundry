@@ -62,7 +62,14 @@
    (Harm Clock, XP) stay native; the stat-value inputs keep the system's dark
    styling (dark field, white text); the tag autocomplete keeps its own look. */
 .pbta.sheet section.window-content
-  :is(input:not([type="checkbox"]):not([type="radio"]), textarea):not(.stat-value):not(.tagify__input) {
+  :is(input:not([type="checkbox"]):not([type="radio"]), textarea, select):not(.stat-value):not(.tagify__input) {
+  background: #ffffff;
+  color: #1a1a1a;
+}
+
+/* Dropdown option lists (e.g. a move's Roll / Category selects on its Details
+   tab) inherit the light theme text otherwise, so pin them to dark-on-white. */
+.pbta.sheet section.window-content select option {
   background: #ffffff;
   color: #1a1a1a;
 }
