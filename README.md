@@ -47,6 +47,24 @@ the data schema and full architecture notes.
 The compiled LevelDB packs are git-ignored — rebuild them from the checked-in
 `_source` JSON with `npm run build`.
 
+## Deployment
+
+```bash
+npm run deploy              # build packs, rsync to the server, restart Foundry
+```
+
+[`deploy.sh`](deploy.sh) builds the LevelDB packs, rsyncs the runnable module to
+the Foundry server (`root@foundry.jjk3.com:/home/foundry/foundrydata/Data/modules/the-sprawl`,
+excluding source and dev files), fixes ownership to `foundry:foundry`, and
+restarts the `foundryvtt` service. Pass `--no-restart` to skip the restart:
+
+```bash
+npm run deploy -- --no-restart
+```
+
+After deploying, enable **The Sprawl** in your world's **Manage Modules** screen
+and reload.
+
 ## Credits
 
 *The Sprawl* is © Hamish Cameron / Ardens Ludere. This module is an unofficial
