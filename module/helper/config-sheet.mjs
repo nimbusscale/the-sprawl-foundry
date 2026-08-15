@@ -44,7 +44,9 @@ export const configSheet = async () => {
         attributes: {
           harm: {
             label: i18n("sprawl.character.attrTop.harm.label"),
-            description: i18n("sprawl.character.attrTop.harm.description"),
+            // No description: the banded First Aid / Professional / Out headers
+            // (added in the sheet render hook) already convey the segments.
+            description: null,
             customLabel: false,
             userLabel: false,
             position: "top",

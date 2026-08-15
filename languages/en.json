@@ -22,6 +22,11 @@
           "label": "Biography"
         }
       },
+      "harmClock": {
+        "firstAid": "First Aid",
+        "professional": "Professional",
+        "out": "Out"
+      },
       "attrTop": {
         "harm": {
           "label": "Harm Clock",

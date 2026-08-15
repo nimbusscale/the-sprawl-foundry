@@ -139,6 +139,56 @@
   filter: drop-shadow(0 0 3px #ff2e88);
 }
 
+/* Harm Clock — the module's JS regroups the six segments into the three Sprawl
+   severity bands (First Aid / Professional / Out), each a colour-coded box with
+   a header, so it's clear which segments mean what. */
+.pbta.sheet .cell--attr-harm .cell__clock {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.pbta.sheet .harm-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 4px 8px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-top-width: 3px;
+  border-radius: 4px;
+}
+
+.pbta.sheet .harm-group__header {
+  font-size: 10px;
+  line-height: 1;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.pbta.sheet .harm-group__steps {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.pbta.sheet .harm-group__steps input.attr-clock {
+  margin: 0;
+}
+
+.pbta.sheet .harm-band--firstaid { border-top-color: #3fb950; }
+.pbta.sheet .harm-band--pro { border-top-color: #d29922; }
+.pbta.sheet .harm-band--out { border-top-color: #f85149; }
+
+.pbta.sheet .harm-band--firstaid .harm-group__header { color: #3fb950; }
+.pbta.sheet .harm-band--pro .harm-group__header { color: #d29922; }
+.pbta.sheet .harm-band--out .harm-group__header { color: #f85149; }
+
+.pbta.sheet .harm-band--firstaid input.attr-clock { accent-color: #3fb950; }
+.pbta.sheet .harm-band--pro input.attr-clock { accent-color: #d29922; }
+.pbta.sheet .harm-band--out input.attr-clock { accent-color: #f85149; }
+
 /* Scrollbar */
 ::-webkit-scrollbar-thumb {
   background: #ff2e88;

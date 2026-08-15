@@ -132,3 +132,40 @@ Hooks.on('preCreateItem', (item, data) => {
   const hasCustomArt = data.img && data.img !== "icons/svg/item-bag.svg";
   if (!hasCustomArt) item.updateSource({ img: icon });
 });
+
+// Group the six Harm Clock boxes into the three Sprawl severity bands, each with
+// a header, so it is obvious which segments are treatable with first aid, which
+// need a professional, and which mean you are out. The system renders the clock
+// as six bare checkboxes; we reorganise them in place after render. The click
+// handlers live on each checkbox and read data-step, so moving them is safe.
+const HARM_BANDS = [
+  { key: "firstAid", cls: "harm-band--firstaid", count: 3 },
+  { key: "professional", cls: "harm-band--pro", count: 2 },
+  { key: "out", cls: "harm-band--out", count: 1 }
+];
+
+Hooks.on('renderActorSheet', (app, html) => {
+  if (app?.actor?.type !== "character") return;
+  const root = html?.[0] ?? html;
+  const clock = root?.querySelector?.(".cell--attr-harm .cell__clock");
+  if (!clock || clock.dataset.sprawlHarm) return;
+  const boxes = Array.from(clock.querySelectorAll("input.attr-clock"));
+  const total = HARM_BANDS.reduce((n, b) => n + b.count, 0);
+  if (boxes.length !== total) return; // only touch the standard 6-step harm clock
+  clock.dataset.sprawlHarm = "1";
+  clock.replaceChildren();
+  let idx = 0;
+  for (const band of HARM_BANDS) {
+    const group = document.createElement("div");
+    group.className = `harm-group ${band.cls}`;
+    const header = document.createElement("div");
+    header.className = "harm-group__header";
+    header.textContent = game.i18n.localize(`sprawl.character.harmClock.${band.key}`);
+    group.appendChild(header);
+    const steps = document.createElement("div");
+    steps.className = "harm-group__steps";
+    for (let k = 0; k < band.count; k++) steps.appendChild(boxes[idx++]);
+    group.appendChild(steps);
+    clock.appendChild(group);
+  }
+});
