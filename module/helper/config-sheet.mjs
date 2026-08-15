@@ -269,9 +269,17 @@ export const configSheet = async () => {
 
   // Hide PbtA sheet-config options that aren't relevant to The Sprawl.
   await game.settings.set('pbta', 'hideRollFormula', true);
+  // Forward and Ongoing are core Sprawl modifiers: the system auto-adds them to
+  // every move roll and clears Forward afterward. Kept as free number fields so
+  // they can hold +1 (assess, etc.), -1 ongoing, and the -2 forward from the
+  // "interfere" side of help or interfere.
   await game.settings.set('pbta', 'hideForward', false);
   await game.settings.set('pbta', 'hideOngoing', false);
-  await game.settings.set('pbta', 'hideHold', false);
-  await game.settings.set('pbta', 'hideRollMode', false);
+  // Hold is always move-specific in The Sprawl (Console Cowboy, assess, etc.);
+  // the two holds that matter mechanically are [Intel] and [Gear], which are
+  // their own left-column fields. So the generic global Hold resource is hidden.
+  await game.settings.set('pbta', 'hideHold', true);
+  // The Sprawl has no advantage/disadvantage (3d6 keep 2), so hide Roll Mode.
+  await game.settings.set('pbta', 'hideRollMode', true);
   await game.settings.set('pbta', 'hideUses', false);
 };
