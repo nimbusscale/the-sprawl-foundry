@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you attempt to recruit a specialist or a team of specialists to directly assist with your mission, roll Edge.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>Choose another custom weapon.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you <strong>play hardball</strong>, roll Synth.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

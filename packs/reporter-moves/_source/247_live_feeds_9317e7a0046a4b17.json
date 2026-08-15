@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you scan the feeds to <strong>research</strong> a topic, you may always ask a follow up question. On a 10+, take an additional [intel].</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When Black ICE gets through your defenses, choose one thing it cannot do as part of that consequence:<br>• harm you<br>• trap you online<br>• identify or locate you</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

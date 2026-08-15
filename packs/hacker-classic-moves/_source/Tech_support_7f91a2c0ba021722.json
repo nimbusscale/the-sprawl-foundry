@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you help a team member while jacked into the matrix, roll Mind instead of Links.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

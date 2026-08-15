@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>A heavily customized collection of specialized hardware and software. Choose 4 programs instead of 2.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

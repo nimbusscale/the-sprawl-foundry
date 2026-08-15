@@ -10,7 +10,7 @@
     "name": "",
     "description": "<strong>Starting Move.</strong> At the start of a mission, roll Edge.<br><br>During the mission, spend 1 hold to invoke one of the following effects:<br>• Ask one question from the <strong>research</strong> list<br>• Take +1 forward when <strong>monstering</strong><br>• Find a piece of evidence that links this mission to a current story; start a Story Clock and a linked Noise Clock or roll to <strong>gather evidence</strong>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you corner someone and hound them with questions to get to the bottom of a story, roll Edge.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

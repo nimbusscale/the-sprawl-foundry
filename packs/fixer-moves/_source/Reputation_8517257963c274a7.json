@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you meet someone of consequence who might have heard of you, roll Edge. Either you or the MC can say whether someone is \"of consequence\", but once you've made the reputation move on someone, they're \"of consequence\" and will be a recurring part of the story.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

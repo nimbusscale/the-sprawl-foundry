@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>You can sell a persona so well that you set security forces at ease. While you are in disguise and your cover has not been blown, when you roll a 12+ to <strong>fast talk</strong> you may lower the Action Clock by one segment.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

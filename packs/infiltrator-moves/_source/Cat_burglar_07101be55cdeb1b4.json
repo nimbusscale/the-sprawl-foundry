@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>You specialise in infiltrating by unconventional access points and manoeuvring through locations by unconventional routes. During your infiltration, you will have opportunity to steal incidental portable items that might be useful later. After you have spent all your <strong>covert entry</strong> hold infiltrating a secure area through stealth and dexterity, gain [gear].</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>You've demonstrated the use of just about every piece of gear available on the street. When you produce equipment, take +1 forward with that piece of gear if you use it immediately.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

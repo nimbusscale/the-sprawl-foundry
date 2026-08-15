@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you spend [intel] and give mission advice based on your <strong>research</strong>, your team takes +1 forward to follow that advice and you mark experience.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

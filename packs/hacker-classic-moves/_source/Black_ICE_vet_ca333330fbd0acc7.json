@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When Black ICE executes a routine against you, the MC only chooses two options.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

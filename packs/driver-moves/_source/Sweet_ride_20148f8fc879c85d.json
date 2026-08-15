@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you hit the street in your vehicle, roll Style + your vehicle's Looks.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

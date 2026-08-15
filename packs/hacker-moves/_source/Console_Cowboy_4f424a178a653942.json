@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you establish unauthorized access to a secure system, roll Mind.<br><br>Hold lasts until you jack out or lose access to the system. Spend 1 hold to:<br><br>• <strong>Control</strong> — bypass one digital barrier, or perform one normal operation on a subsystem you can reach, without rolling (loop cameras, unlock doors, alter a record, disable an alarm, kill lights, redirect an elevator, stop machinery, delete a file).<br>• <strong>Ghost</strong> — prevent one alert or one increase in Trace caused by your intrusion.<br>• <strong>Counter</strong> — cancel one ICE or counter-hacker consequence directed at you, your deck, or your software.<br>• <strong>Open a Door</strong> — create a digital advantage for yourself or a teammate; give +1 forward when someone acts directly on the opening you created.<br>• <strong>Scrub</strong> — erase the evidence of one specific digital action, or reduce Trace by 1.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

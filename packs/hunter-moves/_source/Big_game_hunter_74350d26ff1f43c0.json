@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you spring a trap for a target you have investigated, roll Edge.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

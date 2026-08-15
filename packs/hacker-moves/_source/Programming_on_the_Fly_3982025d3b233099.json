@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>Once per intrusion, invoke any program you don't normally have as though it were installed on your deck.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

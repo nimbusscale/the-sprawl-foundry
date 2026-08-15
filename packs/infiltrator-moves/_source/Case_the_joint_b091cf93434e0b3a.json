@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you take time to examine a location for security weaknesses you can exploit, roll Edge.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

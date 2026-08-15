@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you infiltrate a location you can get your team in as well. When you spend hold to bypass a security system or guard or escape notice, your team may accompany you.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

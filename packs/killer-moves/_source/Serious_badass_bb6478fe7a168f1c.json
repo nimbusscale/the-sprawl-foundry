@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you enter a charged situation, roll Style.<br><br>Spend 1 hold to make eye contact with an NPC present, who freezes or flinches and can't act until you break it off.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>Once per mission you may introduce a new Contact. Name the contact, say what they do, then roll Style.<br><br>After you've rolled, describe how you contact them; the MC will ask some questions.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

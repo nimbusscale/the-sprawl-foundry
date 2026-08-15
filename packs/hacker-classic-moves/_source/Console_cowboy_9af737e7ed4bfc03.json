@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you connect to a secure system, roll Mind.<br><br>While in that system, you may spend 1 hold for any of the following effects:<br>• Prevent a construct from triggering an alert<br>• Avoid an ICE routine executed against you, your deck, or your programs<br>• Increase your hold over compromised security or manipulated systems by 1</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

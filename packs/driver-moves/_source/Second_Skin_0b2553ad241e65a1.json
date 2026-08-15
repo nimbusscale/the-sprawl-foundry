@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When jacked in through your Neural Interface to a cyber-linked vehicle:<br>• when you act under pressure, roll Cool + your car's power<br>• if you mix it up, roll Synth (instead of Meat) + your car's power<br>• if you play hardball, roll Edge + your car's looks<br>• if you help or interfere with someone, roll Links + your car's power<br>• if someone interferes with you, add your car's weakness to their roll (in addition to their links)</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

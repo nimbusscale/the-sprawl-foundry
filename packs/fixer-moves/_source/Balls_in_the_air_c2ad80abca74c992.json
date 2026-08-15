@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>+1 crew and choose a new job.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

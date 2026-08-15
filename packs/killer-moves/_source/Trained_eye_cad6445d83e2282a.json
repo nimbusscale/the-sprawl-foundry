@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you evaluate a person, vehicle, drone or gang, roll Cool.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

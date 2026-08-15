@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you help or interfere with someone, roll Style instead of Links.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

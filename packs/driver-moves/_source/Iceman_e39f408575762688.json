@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you try to fast talk someone, roll Cool.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

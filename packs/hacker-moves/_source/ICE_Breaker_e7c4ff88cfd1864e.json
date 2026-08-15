@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>Once per intrusion, when ICE successfully acts against you, cancel that consequence. If you immediately act against that ICE, take +1 forward.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

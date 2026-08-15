@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>Choose another piece of cyberware. Describe why you got it and who paid for it as normal.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

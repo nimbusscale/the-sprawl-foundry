@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When Black ICE would inflict physical harm on you, invoke Safety Cutout to take no harm. Your connection is immediately severed.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

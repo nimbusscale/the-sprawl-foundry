@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>You always have an escape plan prepared. When shit hits the fan and you decide to bail out, roll Mind.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

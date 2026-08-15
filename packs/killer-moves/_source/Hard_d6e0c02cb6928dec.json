@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you make the harm move, subtract your Meat from your roll.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

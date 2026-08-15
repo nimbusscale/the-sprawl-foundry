@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>Choose one more area of expertise.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you shut yourself away with a problem or piece of cutting edge tech, make a <strong>research</strong> move. You may use one question to ask any question about the object of your contemplation and study.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

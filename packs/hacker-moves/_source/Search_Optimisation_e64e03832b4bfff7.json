@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you Research in the Matrix, you may always ask a follow-up Research question. On a 10+, also take an additional [intel].</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

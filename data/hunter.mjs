@@ -2,7 +2,7 @@ export const hunterMoves = [
   // === Starting Moves (you get these two) ===
   {
     name: "Ear to the ground",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Hunter",
     rollType: "",
     description: "You have a knack for loosening lips and picking up information. When you circulate among a neighbourhood or a group of people, you may <strong>research</strong> to gather information.",
@@ -10,7 +10,7 @@ export const hunterMoves = [
   },
   {
     name: "It all fits together!",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Hunter",
     rollType: "edge",
     description: "You're a master of making connections between seemingly unrelated events. At the start of a mission, roll Edge.<br><br>As you put everything together during the mission, spend 1 hold at any time to ask a question from the <strong>research</strong> list.",
@@ -19,7 +19,7 @@ export const hunterMoves = [
   // === Optional Moves (choose two more) ===
   {
     name: "Big game hunter",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Hunter",
     rollType: "edge",
     description: "When you spring a trap for a target you have investigated, roll Edge.",
@@ -31,7 +31,7 @@ export const hunterMoves = [
   },
   {
     name: "Chromed",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Hunter",
     rollType: "",
     description: "Choose another piece of cyberware at character creation or in downtime. Describe how you got it and paid for it the same as you did your first piece of cyberware.",
@@ -39,7 +39,7 @@ export const hunterMoves = [
   },
   {
     name: "Deadbeat",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Hunter",
     rollType: "",
     description: "Everyone knows you only help your friends out when it's convenient for you. When you <strong>hit the street</strong>, you never take the -1 penalty when you avoid your contacts' problems. You may still select the option that your contact has a problem, and if you do that choice may have fictional effects.",
@@ -47,7 +47,7 @@ export const hunterMoves = [
   },
   {
     name: "Enhance",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Hunter",
     rollType: "",
     description: "When you examine your gathered evidence, gain [intel] and roll <strong>research</strong> with Edge instead of Mind.",
@@ -55,7 +55,7 @@ export const hunterMoves = [
   },
   {
     name: "Eye for detail",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Hunter",
     rollType: "",
     description: "You are a master at tailing people and staking out locations. When you perform surveillance on a person or a place, gain [intel] and roll <strong>assess</strong>.",
@@ -63,7 +63,7 @@ export const hunterMoves = [
   },
   {
     name: "Human terrain",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Hunter",
     rollType: "",
     description: "When you investigate a group and spend [intel], name that group as your target. You gain +1 ongoing while acting against or in pursuit of that group. You may only target one group at a time.",
@@ -71,7 +71,7 @@ export const hunterMoves = [
   },
   {
     name: "On the trail",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Hunter",
     rollType: "",
     description: "When you want to find someone or something, name your target. When you gain [intel], you may note that it concerns your target. When you spend three such [intel], the MC will describe where your target is; you say how the clues led you to that knowledge and how you have your target or its defenses at a disadvantage.",
@@ -79,7 +79,7 @@ export const hunterMoves = [
   },
   {
     name: "See the angles",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Hunter",
     rollType: "",
     description: "At the start of the Action Phase, gain [intel] and [gear].",
@@ -87,7 +87,7 @@ export const hunterMoves = [
   },
   {
     name: "Sniper",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Hunter",
     rollType: "cool",
     description: "When you set up a covered and concealed place to hide, roll Cool.<br><br>Options:<br>• Your site is well hidden<br>• Your site has excellent cover<br>• Your site has an excellent field of view<br>• You have a similarly covered and concealed backup location<br>• Your spot is well secured<br><br>Then describe your hide site.",

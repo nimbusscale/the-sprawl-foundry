@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you give someone a pep talk while in a stressful situation, you <strong>help</strong> them as if you had rolled 10+.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

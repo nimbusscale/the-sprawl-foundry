@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>You're a master of making connections between seemingly unrelated events. At the start of a mission, roll Edge.<br><br>As you put everything together during the mission, spend 1 hold at any time to ask a question from the <strong>research</strong> list.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

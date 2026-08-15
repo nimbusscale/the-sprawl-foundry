@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you <strong>fast talk</strong> someone and roll 7+, you get a little something extra. Take [intel].</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

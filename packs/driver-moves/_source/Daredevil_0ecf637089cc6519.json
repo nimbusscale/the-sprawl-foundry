@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you drive straight into danger without hedging your bets, you get +1 armour. If you take one or more harm, mark experience.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

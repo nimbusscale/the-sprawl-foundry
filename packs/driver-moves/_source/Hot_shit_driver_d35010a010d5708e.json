@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you're driving a cyber-linked vehicle in a high-pressure situation, roll Edge.<br><br>You may spend 1 hold to do one of the following:<br>• Avoid one external danger (a rocket, a burst of gunfire, a collision, etc)<br>• Escape one pursuing vehicle<br>• Maintain control of the vehicle<br>• Impress, dismay or frighten someone</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

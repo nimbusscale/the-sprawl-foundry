@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>You have a group of loyal confidantes within your larger circle of believers. This is a small gang of 5-10 believers (2-harm small loyal 1-armour). Pick 2:<br>• Your confidantes are well armed: add +1 harm<br>• Your confidantes are well armoured: +1 armour and +obvious<br>• Your confidantes are ex-military: add +disciplined<br>• Your confidantes have bikes or a couple of other vehicles: add +mobile</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

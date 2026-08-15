@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When helping or interfering while piloting a drone, roll Edge instead of Links.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

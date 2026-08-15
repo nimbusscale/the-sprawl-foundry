@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you <strong>mix it up</strong>, you count as a small gang.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When closely examining a network, ICE construct, or counter-hacker, invoke Alert to take +1 forward to Assess.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

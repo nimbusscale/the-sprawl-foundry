@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you're about to be caught somewhere you shouldn't be, but look and act like you belong there, roll Cool.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

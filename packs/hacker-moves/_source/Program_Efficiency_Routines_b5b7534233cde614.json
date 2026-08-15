@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you spend Console Cowboy hold on Control, invoke Efficiency Routines to affect two closely related functions instead of one (loop two adjacent camera feeds, unlock a pair of security doors, alter both an employee record and its access permissions).</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

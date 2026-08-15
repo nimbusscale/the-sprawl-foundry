@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you Help or Interfere through a system you've penetrated, roll Mind instead of Links.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

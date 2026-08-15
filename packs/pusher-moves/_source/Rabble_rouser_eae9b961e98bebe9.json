@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>You may use <strong>vision thing</strong> to sway a potentially sympathetic crowd.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

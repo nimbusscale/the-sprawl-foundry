@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When searching a secure system for information or valuable paydata, invoke Sift to take +1 forward to Research.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you <strong>get the job</strong> and try to <strong>get paid</strong>, choose one extra option, even on a miss.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

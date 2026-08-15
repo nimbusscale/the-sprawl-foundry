@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you <strong>assess</strong> while leading a mission from the front, hold +1, even if you miss.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

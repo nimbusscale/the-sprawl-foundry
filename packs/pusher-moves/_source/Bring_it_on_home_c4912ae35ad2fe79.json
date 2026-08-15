@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>Whenever you ask someone a question with <strong>one million points of light</strong>, you may ask a follow up question from the list. When you succeed at <strong>vision thing</strong>, gain 1 extra hold.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

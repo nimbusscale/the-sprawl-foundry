@@ -10,7 +10,7 @@
     "name": "",
     "description": "<strong>Starting Move.</strong> After receiving a job you may look through your accumulated parts and supplies for equipment that might help with the current mission. Roll Mind.",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

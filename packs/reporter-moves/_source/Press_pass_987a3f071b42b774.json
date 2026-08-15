@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>If you reveal your public persona to <strong>fast talk</strong> your way in, do not roll the dice, you count as rolling a 10+. Take [intel] and advance the Legwork Clock.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

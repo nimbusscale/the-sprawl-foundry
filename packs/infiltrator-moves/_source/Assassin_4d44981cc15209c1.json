@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you attack unexpectedly, ask one question from the <strong>assess</strong> list for free.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

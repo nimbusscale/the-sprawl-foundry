@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you hit the street to sell something and roll a 7-9, choose one fewer result.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you <strong>assess</strong>, roll Mind instead of Edge.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

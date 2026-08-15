@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>You have a knack for loosening lips and picking up information. When you circulate among a neighbourhood or a group of people, you may <strong>research</strong> to gather information.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

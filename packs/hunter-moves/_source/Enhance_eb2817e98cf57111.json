@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you examine your gathered evidence, gain [intel] and roll <strong>research</strong> with Edge instead of Mind.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

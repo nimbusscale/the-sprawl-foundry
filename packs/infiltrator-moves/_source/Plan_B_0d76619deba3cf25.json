@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When shit hits the fan and you have to get out, name your escape route and roll Cool.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

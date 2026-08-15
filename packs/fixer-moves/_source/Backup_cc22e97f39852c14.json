@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>You have a group of \"associates\" who provide security. This is a small gang of 5-10 hired thugs (2-harm +small +employees 1-armour). Pick 2:<br>• Your associates are well armed: add 1 harm<br>• Your associates are well armoured: add 1 armour and +obvious<br>• Your associates are ex-military: add +disciplined<br>• Your associates are more than muscle to you: replace +employees with +loyal<br>• Your associates have bikes or a couple of other vehicles: add +mobile<br>• You have a large group of associates (15-30): replace +small with +medium<br><br>Gain the following job, and +1 crew:<br>• Protection: Your associates have your back. Disaster: Your associates have pissed off the wrong people</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

@@ -2,7 +2,7 @@ export const soldierMoves = [
   // === Starting Moves ===
   {
     name: "Here's the plan",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Soldier",
     rollType: "",
     description: "<strong>Starting Move.</strong> When you plan a Mission, everyone to whom you assign a task takes +1 ongoing while they act on that task according to the plan. Anyone who rolls a miss or goes off the plan loses their bonus for that mission. If you <strong>get paid</strong>, mark experience.",
@@ -10,7 +10,7 @@ export const soldierMoves = [
   },
   {
     name: "I love it when a plan comes together",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Soldier",
     rollType: "edge",
     description: "<strong>Starting Move.</strong> At the start of a mission, roll Edge.<br><br>During the mission, spend 1 hold for one of the following effects:<br>• You have that piece of gear that you need, right now<br>• You appear in a scene where you are needed, right now",
@@ -23,7 +23,7 @@ export const soldierMoves = [
   // === Optional Moves ===
   {
     name: "Aura of professionalism",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Soldier",
     rollType: "",
     description: "When you <strong>get the job</strong> and try to <strong>get paid</strong>, choose one extra option, even on a miss.",
@@ -31,7 +31,7 @@ export const soldierMoves = [
   },
   {
     name: "Chromed",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Soldier",
     rollType: "",
     description: "Choose another piece of cyberware at character creation or in downtime. Describe how you got it and paid for it the same as you did your first piece of cyberware.",
@@ -39,7 +39,7 @@ export const soldierMoves = [
   },
   {
     name: "Corporate knowledge",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Soldier",
     rollType: "",
     description: "You used to be a Company Man. When you <strong>research</strong> a corporation, you may always ask a follow up question. On a 10+, take an additional [intel].",
@@ -47,7 +47,7 @@ export const soldierMoves = [
   },
   {
     name: "Exit strategy",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Soldier",
     rollType: "mind",
     description: "You always have an escape plan prepared. When shit hits the fan and you decide to bail out, roll Mind.",
@@ -59,7 +59,7 @@ export const soldierMoves = [
   },
   {
     name: "Hands-on management",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Soldier",
     rollType: "mind",
     description: "When you <strong>mix it up</strong> while directing a mission from the front, roll Mind instead of Meat.",
@@ -67,7 +67,7 @@ export const soldierMoves = [
   },
   {
     name: "Recruiter",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Soldier",
     rollType: "edge",
     description: "When you attempt to recruit a specialist or a team of specialists to directly assist with your mission, roll Edge.",
@@ -79,7 +79,7 @@ export const soldierMoves = [
   },
   {
     name: "Slippery",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Soldier",
     rollType: "edge",
     description: "At the end of a mission during which you planted or hid evidence to shift blame away from you and your team, name who you threw under the corporate bus and roll Edge.",
@@ -91,7 +91,7 @@ export const soldierMoves = [
   },
   {
     name: "Steady presence",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Soldier",
     rollType: "",
     description: "When you give someone a pep talk while in a stressful situation, you <strong>help</strong> them as if you had rolled 10+.",
@@ -99,7 +99,7 @@ export const soldierMoves = [
   },
   {
     name: "Tactical operations",
-    moveType: "move",
+    moveType: "playbook",
     playbook: "Soldier",
     rollType: "",
     description: "When you <strong>assess</strong> while leading a mission from the front, hold +1, even if you miss.",

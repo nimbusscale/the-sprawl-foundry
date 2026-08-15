@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>You are a master at tailing people and staking out locations. When you perform surveillance on a person or a place, gain [intel] and roll <strong>assess</strong>.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When <strong>acting under pressure</strong> while in physical danger, roll Edge instead of Cool.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

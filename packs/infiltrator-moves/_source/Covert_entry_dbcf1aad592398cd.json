@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you attempt to infiltrate a secure area alone, roll Cool.<br><br>As the MC describes the infiltration and the security measures you must overcome, you may spend 1 hold to describe how you overcome the obstacle and:<br>• Bypass a security system or guard.<br>• Disable a security system you have bypassed.<br>• Disable a guard.<br>• Escape notice.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

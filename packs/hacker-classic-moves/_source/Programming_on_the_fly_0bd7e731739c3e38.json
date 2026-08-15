@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>You can adapt your programs to the specific weaknesses of matrix constructs as you encounter them. When you successfully compromise security or manipulate systems, hold +1.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

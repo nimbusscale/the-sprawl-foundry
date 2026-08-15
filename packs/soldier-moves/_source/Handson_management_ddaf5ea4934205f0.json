@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When you <strong>mix it up</strong> while directing a mission from the front, roll Mind instead of Meat.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

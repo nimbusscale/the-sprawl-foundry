@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>Your identity is a mystery which you closely guard. Your deck has +2 Stealth.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

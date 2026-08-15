@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>When Trace would increase, invoke Identity Protection to reduce that increase by 1.</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {

@@ -10,7 +10,7 @@
     "name": "",
     "description": "<p>At the start of the Action Phase, gain [intel] and [gear].</p>",
     "requiresMove": "",
-    "moveType": "move",
+    "moveType": "playbook",
     "rollFormula": "",
     "moveGroup": "",
     "moveResults": {
