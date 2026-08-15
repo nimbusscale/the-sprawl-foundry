@@ -25,6 +25,17 @@
   box-shadow: 0 0 8px #ff2e88;
 }
 
+/* Section / group headers ("Basic Moves", "Playbook Moves", "Matrix Moves",
+   "Directives", "Other") and the Forward / Ongoing / Hold cell labels.
+   The PbtA system hard-codes these to black (color:#000) with a black
+   underline, which is unreadable on our dark background. The stat and
+   resource titles are more specific and stay cyan/white. */
+.pbta.sheet .cell__title,
+.pbta.sheet .cell__title a {
+  color: #c9d1d9;
+  border-bottom-color: #ff2e88;
+}
+
 /* Tabs */
 .pbta.sheet .tabs .item {
   background: #161b22;
@@ -51,6 +62,15 @@
 
 .pbta.sheet :is(.cell--attributes-top, .cell--attributes-left) input:hover {
   box-shadow: 0 0 6px #00e5ff;
+}
+
+/* Forward / Ongoing / Hold value inputs. The PbtA system gives these a nearly
+   transparent background and leaves the text the default black, so the numbers
+   vanish against our dark sheet. Recolor the text so increments are visible. */
+.pbta.sheet .sheet-resources .cell--forward input,
+.pbta.sheet .sheet-resources .cell--ongoing input,
+.pbta.sheet .sheet-resources .cell--hold input {
+  color: #c9d1d9;
 }
 
 /* Buttons */
