@@ -112,3 +112,23 @@ Hooks.on('preUpdateActor', (actor, changes) => {
     foundry.utils.mergeObject(changes, foundry.utils.expandObject(flat));
   }
 });
+
+// Give a freshly-added equipment item a default icon that matches the section it
+// was created in (the "+" button stamps system.equipmentType at creation). Only
+// applied when the item still has Foundry's generic bag icon, so dragging an
+// item that already has its own art from a compendium is never overridden.
+const EQUIPMENT_ICONS = {
+  weapon: "icons/svg/sword.svg",
+  armor: "icons/svg/shield.svg",
+  gear: "icons/svg/item-bag.svg",
+  cyberware: "icons/svg/clockwork.svg",
+  contact: "icons/svg/mystery-man.svg"
+};
+
+Hooks.on('preCreateItem', (item, data) => {
+  if (item.type !== "equipment") return;
+  const icon = EQUIPMENT_ICONS[item.system?.equipmentType];
+  if (!icon) return;
+  const hasCustomArt = data.img && data.img !== "icons/svg/item-bag.svg";
+  if (!hasCustomArt) item.updateSource({ img: icon });
+});
