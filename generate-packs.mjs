@@ -112,7 +112,7 @@ function createEquipment(packName, item) {
     _id: id,
     name: item.name,
     type: "equipment",
-    img: item.equipmentType === "cyberware" ? "icons/svg/circuitry.svg" : "icons/svg/item-bag.svg",
+    img: item.equipmentType === "cyberware" ? "icons/svg/clockwork.svg" : "icons/svg/item-bag.svg",
     effects: [],
     folder: null,
     flags: {},
