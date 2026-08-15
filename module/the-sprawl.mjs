@@ -81,3 +81,34 @@ Hooks.once('pbtaSheetConfig', () => {
   // Load The Sprawl sheet config.
   configSheet();
 });
+
+// Clamp Forward and Ongoing to the values The Sprawl actually uses. Forward is
+// only ever +1 (assess, etc.) down to -2 (the "interfere" side of help or
+// interfere); Ongoing is +1 down to -1. The PbtA system's +/- buttons and
+// number inputs are unbounded, so we cap them here before any write. This runs
+// for every path that changes the value: the buttons, typing, and the system's
+// own auto-reset of Forward after a roll.
+const SPRAWL_RESOURCE_LIMITS = {
+  "system.resources.forward.value": { min: -2, max: 1 },
+  "system.resources.ongoing.value": { min: -1, max: 1 }
+};
+
+Hooks.on('preUpdateActor', (actor, changes) => {
+  const flat = foundry.utils.flattenObject(changes);
+  let touched = false;
+  for (const [path, { min, max }] of Object.entries(SPRAWL_RESOURCE_LIMITS)) {
+    if (path in flat) {
+      const value = Number(flat[path]) || 0;
+      const clamped = Math.min(max, Math.max(min, value));
+      if (clamped !== value) {
+        flat[path] = clamped;
+        touched = true;
+      }
+    }
+  }
+  // Rewrite the change object in place so the clamped values are what gets saved.
+  if (touched) {
+    for (const key of Object.keys(changes)) delete changes[key];
+    foundry.utils.mergeObject(changes, foundry.utils.expandObject(flat));
+  }
+});
