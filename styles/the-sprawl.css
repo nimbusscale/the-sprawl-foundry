@@ -92,14 +92,26 @@
 }
 
 /* ProseMirror editor toolbar (Look / Directives / Links / Contacts). Foundry
-   renders the toolbar with its light-theme palette, so the format icons come
-   out near-black and disappear on our dark sheet. Force the toolbar's text and
-   icons light. The pop-up dropdown menus keep their own light background and
-   stay readable, so they're left alone. */
-.pbta.sheet :is(.actor, .item) section.window-content
-  :is(prose-mirror, .prosemirror) menu
-  :is(button, button i, .pm-dropdown, .pm-dropdown span, .source-code) {
+   renders the toolbar (menu.editor-menu) with its light-theme palette, so the
+   format icons come out near-black and vanish on our dark sheet. Give the bar a
+   dark-chrome background and force its text/icons light so they have contrast.
+   The pop-up dropdown lists keep their own light background and stay readable. */
+.pbta.sheet section.window-content menu.editor-menu {
+  background: #161b22;
+  border-bottom: 1px solid #ff2e88;
+}
+
+.pbta.sheet section.window-content menu.editor-menu,
+.pbta.sheet section.window-content menu.editor-menu button,
+.pbta.sheet section.window-content menu.editor-menu button i,
+.pbta.sheet section.window-content menu.editor-menu li,
+.pbta.sheet section.window-content menu.editor-menu span,
+.pbta.sheet section.window-content menu.editor-menu .pm-dropdown {
   color: #c9d1d9;
+}
+
+.pbta.sheet section.window-content menu.editor-menu button:hover {
+  color: #ff2e88;
 }
 
 /* Character image */
