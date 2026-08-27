@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REMOTE_HOST="root@foundry.jjk3.com"
+REMOTE_HOST="root@rpg.jjk3.com"
 REMOTE_PATH="/home/foundry/foundrydata/Data/modules/the-sprawl"
 NO_RESTART=false
 
