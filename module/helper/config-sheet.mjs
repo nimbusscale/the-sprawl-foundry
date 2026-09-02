@@ -258,6 +258,96 @@ export const configSheet = async () => {
             moves: []
           }
         }
+      },
+      // Mission — one actor per mission. A lean tracker holding the two mission
+      // clocks (Legwork = how much noise the crew makes, Action = how alert the
+      // target is) plus a little metadata, so the Actors directory doubles as the
+      // mission log. baseType "npc" gives the leaner GM-facing layout (no stats).
+      // Mission actors auto-grant players Observer on creation (see the
+      // preCreateActor hook) so the clocks show to players with no GM setup.
+      mission: {
+        label: i18n("sprawl.mission.label"),
+        baseType: "npc",
+        attributes: {
+          legwork: {
+            label: i18n("sprawl.mission.attrTop.legwork.label"),
+            description: i18n("sprawl.mission.attrTop.legwork.description"),
+            customLabel: false,
+            userLabel: false,
+            position: "top",
+            type: "Clock",
+            value: 0,
+            max: 6,
+            steps: ["1500", "1800", "2100", "2200", "2300", "0000"]
+          },
+          action: {
+            label: i18n("sprawl.mission.attrTop.action.label"),
+            description: i18n("sprawl.mission.attrTop.action.description"),
+            customLabel: false,
+            userLabel: false,
+            position: "top",
+            type: "Clock",
+            value: 0,
+            max: 6,
+            steps: ["1500", "1800", "2100", "2200", "2300", "0000"]
+          }
+        },
+        attrLeft: {
+          fixer: {
+            label: i18n("sprawl.mission.attrLeft.fixer.label"),
+            description: i18n("sprawl.mission.attrLeft.fixer.description"),
+            customLabel: false,
+            userLabel: false,
+            position: "left",
+            type: "LongText",
+            value: ""
+          },
+          employer: {
+            label: i18n("sprawl.mission.attrLeft.employer.label"),
+            description: i18n("sprawl.mission.attrLeft.employer.description"),
+            customLabel: false,
+            userLabel: false,
+            position: "left",
+            type: "LongText",
+            value: ""
+          },
+          payoff: {
+            label: i18n("sprawl.mission.attrLeft.payoff.label"),
+            description: i18n("sprawl.mission.attrLeft.payoff.description"),
+            customLabel: false,
+            userLabel: false,
+            position: "left",
+            type: "Number",
+            value: 0
+          },
+          description: {
+            label: i18n("sprawl.mission.attrLeft.description.label"),
+            description: i18n("sprawl.mission.attrLeft.description.description"),
+            customLabel: false,
+            userLabel: false,
+            position: "left",
+            type: "LongText",
+            value: ""
+          }
+        }
+      },
+      // Corp — one actor holding a dynamic list of named corporate clocks, each
+      // tracking how much a corporation knows about and cares about the crew.
+      // Each clock is an embedded equipment item in the `clock` section, so the
+      // GM gets native add / rename / delete; a renderActorSheet hook draws the
+      // six-segment clock widget on each row (fill stored in the-sprawl.clockValue
+      // flag). Corp actors keep default (GM-only) ownership.
+      corp: {
+        label: i18n("sprawl.corp.label"),
+        baseType: "npc",
+        // The whole sheet is just the Corporate Clocks list — no notes, no
+        // description/moves tabs (the renderActorSheet hook strips those).
+        equipmentTypes: {
+          clock: {
+            label: i18n("sprawl.corp.equipmentTypes.clock.label"),
+            moves: []
+          }
+        }
       }
     }
   };

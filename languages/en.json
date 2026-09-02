@@ -139,6 +139,45 @@
           "label": "Gear"
         }
       }
+    },
+    "mission": {
+      "label": "Mission",
+      "attrTop": {
+        "legwork": {
+          "label": "Legwork Clock",
+          "description": "How much noise the crew makes getting ready. Fill segments as the crew draws attention during legwork."
+        },
+        "action": {
+          "label": "Action Clock",
+          "description": "How alert the target is. Fill segments as the crew is noticed during the action phase."
+        }
+      },
+      "attrLeft": {
+        "fixer": {
+          "label": "Fixer",
+          "description": "Who set up this job."
+        },
+        "employer": {
+          "label": "Employer",
+          "description": "Who is paying, and what they want done."
+        },
+        "payoff": {
+          "label": "Payoff (Cred)",
+          "description": "Agreed payment for the job."
+        },
+        "description": {
+          "label": "Briefing",
+          "description": "The job, the target, intel, and notes as the mission plays out."
+        }
+      }
+    },
+    "corp": {
+      "label": "Corp",
+      "equipmentTypes": {
+        "clock": {
+          "label": "Corporate Clocks"
+        }
+      }
     }
   }
 }

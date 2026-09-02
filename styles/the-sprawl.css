@@ -189,6 +189,36 @@
 .pbta.sheet .harm-band--pro input.attr-clock { accent-color: #d29922; }
 .pbta.sheet .harm-band--out input.attr-clock { accent-color: #f85149; }
 
+/* Mission clocks — the two mission clocks (Legwork = crew noise, Action = target
+   alertness) render natively as standard six-box clocks. Give each its own neon
+   accent so they read as a distinct pair: Legwork cyan, Action magenta. */
+.pbta.sheet .cell--attr-legwork input.attr-clock { accent-color: #00e5ff; }
+.pbta.sheet .cell--attr-action input.attr-clock { accent-color: #ff2e88; }
+
+/* Mission is a lean tracker — the module strips its tabbed main column, so let
+   the remaining left column (fixer, employer, payoff, briefing) fill the width
+   the tabs left behind. */
+.sprawl-mission .sheet-bottom > section { flex: 1 1 auto; }
+.sprawl-mission .cell--aesthetics,
+.sprawl-mission .cell--attributes-left { width: 100%; }
+
+/* Corp clocks — a six-segment clock injected by the module onto each corporate-
+   clock item row (in the Corporate Clocks / `clock` equipment section). It sits
+   inline in the row next to the native edit/delete controls. Reuses the Harm
+   Clock's input.attr-clock treatment with a magenta accent. */
+.pbta.sheet .cell--group[data-key="clock"] li.item .cell__clock.corp-clock {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 6px;
+  align-items: center;
+  margin: 0 8px;
+}
+
+.pbta.sheet .cell__clock.corp-clock input.attr-clock {
+  margin: 0;
+  accent-color: #ff2e88;
+}
+
 /* Scrollbar */
 ::-webkit-scrollbar-thumb {
   background: #ff2e88;
